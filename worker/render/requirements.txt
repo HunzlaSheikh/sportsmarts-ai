@@ -1,0 +1,5 @@
+google-cloud-storage
+requests
+pyodbc
+pillow
+ffmpeg-python

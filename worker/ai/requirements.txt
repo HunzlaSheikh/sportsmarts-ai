@@ -1,0 +1,8 @@
+boto3
+pyodbc
+numpy
+scipy
+pandas
+pydub
+imageio[ffmpeg]
+requests
